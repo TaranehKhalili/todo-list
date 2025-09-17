@@ -5,7 +5,7 @@
 
   color-scheme: light dark;
   color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
+  background-color: #d1caca;
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -45,6 +45,8 @@ button {
   background-color: #1a1a1a;
   cursor: pointer;
   transition: border-color 0.25s;
+  color: #2c3e50;
+
 }
 button:hover {
   border-color: #646cff;
